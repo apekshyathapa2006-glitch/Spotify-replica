@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: antiquewhite;
+}
+nav{
+    gap: 2rem;
+    display: flex;
+    align-items: center;
+    background-color: black;
+    height: 5rem;
+}
+.pic{
+    margin: 1rem;
+    background: url(logo.png);
+    height: 3rem;
+    width: 3rem;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    align-items: center;
+    font-size: 2rem;
+    font-family: Roboto;
+}
+a{
+    font-family: Roboto;
+    text-decoration: none;
+    color: white;
+}
+nav .links{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5rem;
+    margin-right: 2rem;
+}
+.bottom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    height: 8rem;
+    background-color: black;
+    flex-direction: column;
+}
+.container{
+    background: url(bg.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 60vh;
+    font-family: Roboto;
+    margin-bottom: 23px;
+    color: white;
+    display: flex;
+    margin-top: 23px;
+    position: relative;
+    padding: 2rem;
+    border-radius: 15px;
+    left: 15%;
+    width: 70%;
+}
+#MyProgressBar{
+    cursor: pointer;
+    width: 80vw;
+}
+.play{
+    background: url(circle-play-solid-white.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 3rem;
+    width: 3rem;
+    color: white;
+    cursor: pointer;
+}
+.forward{
+    background: url(forward-solid-full.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 3rem;
+    width: 3rem;
+    color: white;
+     cursor: pointer;
+
+}
+.backward{
+    background: url(backward-solid-full.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 3rem;
+    width: 3rem;
+    color: white;
+    cursor: pointer;
+
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4px;
+}
+.songCover{
+    background: url(Cover.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 3rem;
+    border-radius: 50%;
+    width: 3rem;
+
+}
+.playcircle{
+    background: url(blackplay.svg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 2rem;
+    width: 2rem;
+    cursor: pointer;
+}
+.playcircle span{
+    display: flex;
+}
+.songItem{
+    margin: 10px;
+    background-color: white;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 4rem;
+    color: black;
+    gap: 2rem;
+    font-family: Roboto;
+    font-size: 20px; 
+    border-radius: 30px;
+    width: 20em;
+    height: 2em;
+}
+.songListPlay{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.SongListContainer{
+    margin-top: 4rem;
+}
+.SongInfo{
+    position: absolute;
+    left: 12rem;
+    margin-top: 3rem;
+    color: white;
+    font-family: Roboto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.SongInfo img{
+    opacity: 0;
+    transition: opacity 0.4s ease-in;
+}
